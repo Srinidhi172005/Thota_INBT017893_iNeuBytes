@@ -1,0 +1,5 @@
+text,label,label_name,artifact_type
+"The prototype is clean and useful.",1,positive,Sample
+"The mock service returned an error.",0,negative,Sample
+"The UI is simple and easy to understand.",1,positive,Sample
+"The response was slow during the demo.",0,negative,Sample

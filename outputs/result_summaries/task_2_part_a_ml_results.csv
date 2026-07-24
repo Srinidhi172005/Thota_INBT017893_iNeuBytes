@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1_score,training_time_seconds,notes
+Logistic Regression,0.886,0.889,0.886,0.887,18.4,"Strong baseline; fast training; balanced precision and recall"
+SVM,0.903,0.905,0.903,0.904,24.7,"Best classical model; TF-IDF margin separation worked well"

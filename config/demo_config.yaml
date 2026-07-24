@@ -1,0 +1,24 @@
+project:
+  name: internship-demo-repository
+  transparency: "All generated results are Demo, Sample, Mock, or Simulated unless explicitly produced by a training run."
+  demo_mode: true
+
+backend:
+  host: 0.0.0.0
+  port: 5001
+  model_path: backend/model/sentiment_pipeline.joblib
+
+frontend:
+  dev_port: 5173
+  api_url: http://localhost:5001
+
+tasks:
+  task1:
+    name: "Computer Vision using CNN Models"
+    dataset: "CIFAR-10 sample/demo references"
+  task2:
+    name: "Sentiment Analysis using ML and DL"
+    dataset: "Sample sentiment CSV"
+  major_project:
+    name: "Sentiment Analysis Web App"
+    type: "Prototype"

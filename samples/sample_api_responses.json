@@ -1,0 +1,17 @@
+{
+  "health": {
+    "status": "ok",
+    "model_loaded": true
+  },
+  "predict": {
+    "input": "The app is fast, clean, and very useful.",
+    "cleaned_text": "app fast clean useful",
+    "sentiment": "positive",
+    "label": 1,
+    "confidence": 0.86,
+    "model": "Logistic Regression"
+  },
+  "error": {
+    "error": "Please provide a non-empty 'text' field."
+  }
+}

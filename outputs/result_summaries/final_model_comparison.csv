@@ -1,0 +1,4 @@
+rank,model,accuracy,precision,recall,f1_score,strength,limitation
+1,LSTM,0.918,0.920,0.918,0.919,"Learns sequence context and handles phrase-level sentiment better","Requires more compute and larger datasets"
+2,SVM,0.903,0.905,0.903,0.904,"Excellent for sparse TF-IDF text features","Less interpretable than Logistic Regression"
+3,Logistic Regression,0.886,0.889,0.886,0.887,"Fast, stable, and easy to explain","May miss nonlinear language patterns"

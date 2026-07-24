@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,training_accuracy,validation_accuracy,training_loss,validation_loss,epochs_completed,early_stopping_epoch,notes
+LSTM,0.918,0.920,0.918,0.919,0.944,0.918,0.182,0.241,8,8,"Best overall demo result; captured word order and sentiment context"

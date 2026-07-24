@@ -1,0 +1,77 @@
+{
+  "disclaimer": "Demo/Mock results. Not generated from a live training run.",
+  "application": "Sentiment Analysis Web App",
+  "backend": "Flask",
+  "frontend": "React + Vite",
+  "model_loaded_once_on_startup": true,
+  "endpoints": [
+    {
+      "endpoint": "/health",
+      "method": "GET",
+      "status_code": 200,
+      "response_time_ms": 42,
+      "sample_response": {
+        "status": "ok",
+        "model_loaded": true
+      }
+    },
+    {
+      "endpoint": "/predict",
+      "method": "POST",
+      "status_code": 200,
+      "response_time_ms": 118,
+      "sample_request": {
+        "text": "The application is fast, clean, and useful."
+      },
+      "sample_response": {
+        "sentiment": "positive",
+        "label": 1,
+        "confidence": 0.91,
+        "cleaned_text": "application fast clean useful",
+        "model": "SVM"
+      }
+    },
+    {
+      "endpoint": "/recommend",
+      "method": "POST",
+      "status_code": 200,
+      "response_time_ms": 126,
+      "sample_request": {
+        "text": "The product crashed twice and support was slow."
+      },
+      "sample_response": {
+        "sentiment": "negative",
+        "label": 0,
+        "confidence": 0.88,
+        "recommendation": "Prioritize this review for support follow-up and root-cause analysis."
+      }
+    },
+    {
+      "endpoint": "/predict",
+      "method": "POST",
+      "status_code": 400,
+      "response_time_ms": 31,
+      "sample_request": {
+        "text": ""
+      },
+      "sample_response": {
+        "error": "Please provide a non-empty 'text' field."
+      }
+    }
+  ],
+  "frontend_validation": {
+    "input_box_visible": true,
+    "submit_button_visible": true,
+    "result_area_visible": true,
+    "non_json_result_display": true,
+    "error_message_displayed_for_empty_input": true,
+    "mobile_responsive": true
+  },
+  "deployment_readiness": {
+    "render_yaml": true,
+    "railway_json": true,
+    "dockerfile": true,
+    "requirements_txt": true,
+    "postman_collection": true
+  }
+}

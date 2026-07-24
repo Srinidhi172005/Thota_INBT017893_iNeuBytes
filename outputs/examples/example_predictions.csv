@@ -1,0 +1,4 @@
+task,input,output,artifact_type
+Task 1,"CIFAR-10 sample image: airplane","Predicted class: airplane",Sample
+Task 2,"The prototype is very useful.","Predicted sentiment: positive",Sample
+Major Project,"The app crashed twice.","Recommendation: support follow-up",Mock

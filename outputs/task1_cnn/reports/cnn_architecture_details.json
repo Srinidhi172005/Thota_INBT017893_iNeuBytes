@@ -1,0 +1,27 @@
+{
+  "traditional_cnn": [
+    "Input 32x32x3",
+    "Conv2D 32 filters 3x3 + ReLU",
+    "MaxPooling2D",
+    "Conv2D 64 filters 3x3 + ReLU",
+    "MaxPooling2D",
+    "Conv2D 64 filters 3x3 + ReLU",
+    "Flatten",
+    "Dense 64 + ReLU",
+    "Dense 10 + Softmax"
+  ],
+  "customized_cnn": [
+    "Input 32x32x3",
+    "Data augmentation: flip, rotate, shift",
+    "Conv2D 32 + BatchNorm + ReLU",
+    "Conv2D 32 + BatchNorm + ReLU",
+    "MaxPooling2D + Dropout 0.25",
+    "Conv2D 64 + BatchNorm + ReLU",
+    "Conv2D 64 + BatchNorm + ReLU",
+    "MaxPooling2D + Dropout 0.30",
+    "Conv2D 128 + BatchNorm + ReLU",
+    "GlobalAveragePooling2D",
+    "Dense 128 + Dropout 0.40",
+    "Dense 10 + Softmax"
+  ]
+}

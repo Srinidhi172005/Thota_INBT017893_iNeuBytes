@@ -1,0 +1,14 @@
+[
+  {
+    "text": "The application is clean, fast, and useful.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "The product crashed twice and wasted my time.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "The interface is okay but the result is excellent.",
+    "sentiment": "positive"
+  }
+]

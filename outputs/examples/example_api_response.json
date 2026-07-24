@@ -1,0 +1,12 @@
+{
+  "artifact_type": "Mock",
+  "endpoint": "/predict",
+  "response": {
+    "input": "The dashboard is polished and useful.",
+    "cleaned_text": "dashboard polished useful",
+    "sentiment": "positive",
+    "label": 1,
+    "confidence": 0.91,
+    "model": "Demo SVM"
+  }
+}

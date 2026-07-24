@@ -1,0 +1,6 @@
+sample_id,class_label,width,height,source,label_type
+cifar_demo_001,airplane,32,32,Demo manifest,Sample
+cifar_demo_002,automobile,32,32,Demo manifest,Sample
+cifar_demo_003,bird,32,32,Demo manifest,Sample
+cifar_demo_004,cat,32,32,Demo manifest,Sample
+cifar_demo_005,deer,32,32,Demo manifest,Sample

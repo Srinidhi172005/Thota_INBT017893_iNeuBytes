@@ -1,0 +1,19 @@
+{
+  "artifact_type": "Sample",
+  "requests": [
+    {
+      "endpoint": "/predict",
+      "method": "POST",
+      "body": {
+        "text": "The dashboard is polished and useful."
+      }
+    },
+    {
+      "endpoint": "/recommend",
+      "method": "POST",
+      "body": {
+        "text": "The app crashed during checkout."
+      }
+    }
+  ]
+}
